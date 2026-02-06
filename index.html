@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12 Days Left – For Ashu 💖</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg,#ffafbd,#ffc3a0);
+  overflow:hidden;
+  text-align:center;
+  color:#4b1c2f;
+}
+.slide{
+  display:none;
+  min-height:100vh;
+  padding:20px;
+}
+.active{display:block;}
+
+.center{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+button{
+  padding:12px 28px;
+  border:none;
+  border-radius:25px;
+  background:#fff;
+  color:#c9184a;
+  font-size:18px;
+  margin:10px;
+  cursor:pointer;
+}
+
+/* HOUSE & DOOR */
+.house{font-size:120px;}
+.door{
+  font-size:90px;
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.1)}
+  100%{transform:scale(1)}
+}
+
+/* LETTER */
+.letter{
+  background:#fff8f0;
+  color:#3a0f1c;
+  border-radius:15px;
+  padding:25px;
+  max-width:600px;
+  margin:auto;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  position:relative;
+  z-index:2;
+}
+
+/* SIGN */
+canvas{
+  border:2px dashed #c9184a;
+  border-radius:10px;
+  background:#fff;
+}
+
+/* TOP TEXT */
+.top{
+  font-size:26px;
+  font-weight:bold;
+  color:#c9184a;
+}
+
+/* ROSES & HEARTS */
+.rose, .heart{
+  position:absolute;
+  top:-40px;
+  font-size:24px;
+  animation:fall linear infinite;
+  z-index:1;
+}
+.heart{
+  color:#ff4d6d;
+  font-size:22px;
+}
+
+@keyframes fall{
+  to{top:120%;}
+}
+
+/* BALLOONS */
+.balloon{
+  position:absolute;
+  bottom:-50px;
+  font-size:30px;
+  animation:fly linear infinite;
+}
+@keyframes fly{
+  to{bottom:120%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="s1">
+  <div class="center">
+    <div class="house">🏠</div>
+    <div class="door" onclick="next(2)">🚪</div>
+    <p>Door open karo… 💌</p>
+  </div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="s2">
+  <div class="center">
+    <div style="font-size:60px;">✉️ ✒️</div>
+    <p>Sign here…</p>
+    <canvas id="sign" width="280" height="150"></canvas>
+    <button onclick="next(3)">Done ✔️</button>
+  </div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="s3">
+  <div class="center">
+    <p>Letter open karna chahte ho? 💭</p>
+    <button onclick="cry()">Nahi 😔</button>
+    <button onclick="happy()">Haan ❤️</button>
+    <div id="react" style="font-size:40px;"></div>
+  </div>
+</div>
+
+<!-- SLIDE 4 LETTER -->
+<div class="slide" id="s4">
+  <div class="center">
+    <div class="letter">
+  <div class="top">✨ 12 DAYS LEFT ✨</div>
+
+  <h2>Advance Happy Birthday 🎂</h2>
+  <h3>Ashu Janu 💖</h3>
+  <h4>Meri Rahat-e-Jaan, Mera Sakoon-e-Qalb 🤍</h4>
+
+  <p>
+    Tumhare hone se main mukammal ho jata hoon…<br>
+    aur jab tum door hoti ho, to jaise kuch adhoora reh jata hai 💔<br><br>
+
+    Tumhari ek jhalak mere dil ko sakoon de deti hai,<br>
+    aur tumhein dekhe baghair mera dil bechain rehta hai 🫀<br><br>
+
+    Tum muskurati ho to lagta hai waqt tham sa gaya ho,<br>
+    aur jab udaas hoti ho, to meri duniya bhi khamosh ho jati hai 🌧️<br><br>
+
+    Tum meri zindagi ka wo hissa ho<br>
+    jiske baghair har khushi adhoori lagti hai ✨<br><br>
+
+    Tumhara naam lene se hi dil halka ho jata hai,<br>
+    jaise har dua qubool hone wali ho 🤲<br><br>
+
+    Tum ho to har din khoobsurat lagta hai,<br>
+    tum na ho to har pal intezar ban jata hai ⏳<br><br>
+
+    Tum meri rahat bhi ho aur meri aadat bhi,<br>
+    tumhari zaroorat mujhe har saans ke saath mehsoos hoti hai 🤍<br><br>
+
+    Tumhein dekh kar mujhe apni zindagi par yaqeen aa jata hai,<br>
+    ke haan… pyaar sach mein hota hai 💞<br><br>
+
+    Tum meri kamzori bhi ho aur meri taqat bhi,<br>
+    tum se hi meri pehchan hai 💍<br><br>
+
+    Tumhara saath ho to darr bhi aasaan lagta hai,<br>
+    aur tumhara khayal ho to raat bhi roshan ho jati hai 🌙<br><br>
+
+    Tum meri kahani ka sabse khoobsurat hissa ho,<br>
+    aur meri har kahani tum se hi shuru hoti hai 📖<br><br>
+
+    Tum ho to main hoon,<br>
+    tum na ho to main sirf ek khali sa ehsaas hoon…<br><br>
+
+    Advance Happy Birthday meri pyari <b>Ashu Janu</b> 🎂💖<br>
+    Tum meri <b>rahat-e-jaan</b>, mera <b>sakoon-e-qalb</b> ho 🌹
+  </p>
+</div>
+
+  </div>
+</div>
+
+<script>
+const slides=document.querySelectorAll('.slide');
+
+function next(n){
+  slides.forEach(s=>s.classList.remove('active'));
+  document.getElementById('s'+n).classList.add('active');
+}
+
+function cry(){
+  document.getElementById('react').innerHTML="😢";
+}
+
+function happy(){
+  document.getElementById('react').innerHTML="😊🎉";
+  setTimeout(()=>{
+    next(4);
+    roses();
+    hearts();
+  },1000);
+}
+
+/* ROSES */
+function roses(){
+  for(let i=0;i<25;i++){
+    let r=document.createElement('div');
+    r.className='rose';
+    r.innerText='🌹';
+    r.style.left=Math.random()*100+'%';
+    r.style.animationDuration=4+Math.random()*3+'s';
+    document.body.appendChild(r);
+  }
+}
+
+/* HEARTS */
+function hearts(){
+  for(let i=0;i<20;i++){
+    let h=document.createElement('div');
+    h.className='heart';
+    h.innerText='❤️';
+    h.style.left=Math.random()*100+'%';
+    h.style.animationDuration=3+Math.random()*3+'s';
+    document.body.appendChild(h);
+  }
+}
+
+/* SIGN DRAW */
+const canvas=document.getElementById("sign");
+const ctx=canvas.getContext("2d");
+let draw=false;
+canvas.addEventListener("mousedown",()=>draw=true);
+canvas.addEventListener("mouseup",()=>draw=false);
+canvas.addEventListener("mousemove",e=>{
+  if(!draw) return;
+  ctx.fillStyle="#c9184a";
+  ctx.beginPath();
+  ctx.arc(e.offsetX,e.offsetY,2,0,Math.PI*2);
+  ctx.fill();
+});
+canvas.addEventListener("touchmove",e=>{
+  e.preventDefault();
+  let r=canvas.getBoundingClientRect();
+  ctx.beginPath();
+  ctx.arc(e.touches[0].clientX-r.left,e.touches[0].clientY-r.top,2,0,Math.PI*2);
+  ctx.fill();
+});
+</script>
+
+</body>
+</html>
